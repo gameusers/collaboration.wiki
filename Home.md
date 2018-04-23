@@ -69,7 +69,7 @@ Next.js での Material UI の使い方は、以下のサンプルを利用し�
 <br><br>
 
 
-## 重要なファイル
+## 開発時の重要なファイル
 
 * components/layout.js
 
