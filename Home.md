@@ -32,7 +32,7 @@ React & webpack & Babel などがセットになったフレームワークで�
 
 ### [MobX](https://mobx.js.org/)
 
-React で状態管理を行うライブラリです。Redux よりも大幅にコードの記述量が下がります。
+React で状態管理を行うライブラリです。Redux よりも大幅にコードの記述量が減ります。
 
     export default class StoreRoot {
   
@@ -55,8 +55,8 @@ React で状態管理を行うライブラリです。Redux よりも大幅に�
 
 基本的にはこれだけです。とても簡単です！
 
-* [参考コード: Store](https://github.com/gameusers/collaboration/blob/master/stores/root.js)
-* [参考コード: Component](https://github.com/gameusers/collaboration/blob/master/components/layout.js)
+* [参考コード: Store](https://github.com/gameusers/collaboration/blob/master/applications/common/layout/stores/layout.js)
+* [参考コード: Component](https://github.com/gameusers/collaboration/blob/master/applications/common/layout/components/layout.js)
 <br><br>
 
 
@@ -64,21 +64,15 @@ React で状態管理を行うライブラリです。Redux よりも大幅に�
 
 便利な React のコンポーネント集です。有効活用してデザインを綺麗に、時間の短縮も図りたいと思っていますが、Next.js で使うには工夫が必要になります。
 
-Next.js はデフォルトで [styled-jsx](https://github.com/zeit/styled-jsx) というスタイルシートの記述法を採用しているのですが、それを使うとサーバーサイドレンダリングする際に、正常にスタイルシートが適用されません。設定方法が悪いだけかもしれないのですが、今のところ対処法がわからないので、Material UI のコンポーネントを使うときだけ、[styled-components](https://github.com/styled-components/styled-components) を使うという奇妙なことになっています。
+Next.js はデフォルトで [styled-jsx](https://github.com/zeit/styled-jsx) というスタイルシートの記述法を採用しているのですが、それを使うとサーバーサイドレンダリングする際に、正常にスタイルシートが適用されません。設定方法が悪いだけかもしれないのですが、今のところ対処法がわからないので、[styled-components](https://github.com/styled-components/styled-components) を採用しました。styled-components を利用すると正常にスタイルが適用できます。
 
-* [参考コード: Component](https://github.com/gameusers/collaboration/blob/master/components/layout.js)
-<br><br>
-
-Next.js での Material UI の使い方は、以下のサンプルを利用して設定しました。改善できる方おられましたら、ぜひ教えてください。
-
-* [Barebones example of Next.js with Styled-Components and Material-UI](https://github.com/adrianmcli/styled-mui-next)
-* [Next.js example](https://github.com/mui-org/material-ui/tree/v1-beta/examples/nextjs)
+* [参考コード: Component](https://github.com/gameusers/collaboration/blob/master/applications/common/layout/components/header/header.js)
 <br><br>
 
 
 ## 開発時の重要なファイル
 
-* components/layout.js
+* applications/common/layout/components/layout.js
 
 `<header><footer>`などを含む、レイアウト部分のHTMLです。<br><br>
 
