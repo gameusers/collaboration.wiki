@@ -64,7 +64,7 @@ React で状態管理を行うライブラリです。Redux よりも大幅に�
 
 便利な React のコンポーネント集です。有効活用してデザインを綺麗に、時間の短縮も図りたいと思っていますが、Next.js で使うには工夫が必要になります。
 
-Next.js はデフォルトで [styled-jsx](https://github.com/zeit/styled-jsx) というスタイルシートの記述法を採用しているのですが、それを使うとサーバーサイドレンダリングする際に、正常にスタイルシートが適用されません。設定方法が悪いだけかもしれないのですが、今のところ対処法がわからないので、[styled-components](https://github.com/styled-components/styled-components) を採用しました。styled-components を利用すると正常にスタイルが適用できます。
+Next.js はデフォルトで [styled-jsx](https://github.com/zeit/styled-jsx) というスタイルシートの記述法を採用しているのですが、それを使うとサーバーサイドレンダリングする際に、正常にスタイルシートが適用されません。設定方法が悪いだけかもしれないのですが、今のところ対処法がわからないので、[styled-components](https://github.com/styled-components/styled-components) を採用することにしました。styled-components を利用すると、Material UI に正常にスタイルを適用できます。
 
 * [参考コード: Component](https://github.com/gameusers/collaboration/blob/master/applications/common/layout/components/header/header.js)
 <br><br>
