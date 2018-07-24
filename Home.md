@@ -66,6 +66,15 @@ React で状態管理を行うライブラリです。Redux よりも大幅に�
 
 Next.js はデフォルトで [styled-jsx](https://github.com/zeit/styled-jsx) というスタイルシートの記述法を採用しているのですが、それを使うとサーバーサイドレンダリングする際に、正常にスタイルシートが適用されません。設定方法が悪いだけかもしれないのですが、今のところ対処法がわからないので、[styled-components](https://github.com/styled-components/styled-components) を採用することにしました。styled-components を利用すると、Material UI に正常にスタイルを適用できます。
 
+Material UI のコンポーネントにスタイルを適用するときは、以下の書き方をしてください。&& {} で囲むことで、スタイルの適用が正常に行われます。
+
+    const StyledButton = styled(Button)`
+      && {
+        margin: 10px;
+        padding: 5px;
+      }
+    `;
+
 * [参考コード: Component](https://github.com/gameusers/collaboration/blob/master/applications/common/layout/components/header/header.js)
 <br><br>
 
